@@ -1,0 +1,153 @@
+/* ===== GLOBAL ===== */
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    padding: 20px;
+}
+
+h1, h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* ===== FORM ===== */
+form {
+    background: white;
+    padding: 20px;
+    width: 500px;
+    margin: auto;
+    border-radius: 6px;
+}
+
+/* label & input FORM ATAS */
+form > label {
+    display: block;
+    margin-top: 10px;
+    text-align: left;
+}
+
+form > input,
+form > textarea {
+    width: 100%;
+    padding: 6px;
+    margin-top: 5px;
+    font-size: 14px;
+    text-align: left;
+}
+
+/* tombol utama */
+form button {
+    width: 100%;
+    margin-top: 15px;
+    padding: 10px;
+    font-size: 14px;
+    display: block;
+}
+
+/* ===== TABLE WRAPPER ===== */
+.table-wrapper {
+    background: white;
+    padding: 20px;
+    margin: 25px auto;
+    width: 90%;
+    max-width: 1200px;
+    border-radius: 6px;
+}
+
+/* ===== TABLE ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+table th {
+    background: #2c3e50;
+    color: white;
+}
+
+table th,
+table td {
+    border: 1px solid #ccc;
+    padding: 14px;
+    text-align: center;
+}
+
+/* input khusus di tabel */
+table td input {
+    width: 80%;
+    padding: 4px;
+    font-size: 13px;
+    margin: 0 auto;
+    display: block;
+    text-align: center;
+}
+
+/* input kecil */
+.input-kecil {
+    width: 60%;
+}
+
+/* ===== BUTTON ===== */
+.btn {
+    display: inline-block;
+    padding: 10px 15px;
+    background: green;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.btn:hover {
+    opacity: 0.85;
+}
+
+/* tombol kecil (edit / hapus) */
+.btn-kecil {
+    padding: 5px 10px;
+    font-size: 12px;
+    width: auto;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* spesifik aksi */
+.btn-edit {
+    background: #3498db;
+}
+
+.btn-hapus {
+    background: #e74c3c;
+}
+
+/* ===== BUTTON GROUP ===== */
+.btn-group {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 15px;
+    flex-wrap: wrap;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+    form {
+        width: 95%;
+    }
+
+    .table-wrapper {
+        width: 95%;
+        padding: 15px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    table td input {
+        width: 90%;
+    }
+}
